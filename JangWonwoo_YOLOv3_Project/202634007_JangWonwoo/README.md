@@ -69,7 +69,7 @@ OpenCV 4.11을 지정한 이유는 수업 코드의 Darknet 모델 로딩 함수
 
 ```bash
 git clone https://github.com/samdaso1739/-123.git
-cd ./-123/202634007_JangWonwoo
+cd ./-123/JangWonwoo_YOLOv3_Project/202634007_JangWonwoo
 ```
 
 위 경로는 이 개인 폴더가 팀 저장소의 `main` 브랜치에 반영된 이후 사용할 수 있습니다.
