@@ -21,3 +21,9 @@ pip install mss opencv-python numpy
 ![데모 결과](demo_result.png)
 ## photo-sketch - 202633977 - 윤재원
 사진을 연필 스케치로 바꾸는 도구입니다. 자세한 설명은 photo-sketch 폴더를 참고하세요.
+
+## YOLOv3 사물 검출 - 202634007 - 장원우
+
+스마트폰으로 촬영한 책상 사진에서 노트북, 물병 등의 사물을 검출하는 프로그램입니다. OpenCV와 YOLOv3를 사용하며, 검출 임계값과 NMS 파라미터를 조정했습니다.
+
+[프로젝트 설명과 실행 방법](JangWonwoo_YOLOv3_Project/202634007_JangWonwoo/README.md)
