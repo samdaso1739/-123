@@ -17,3 +17,5 @@
 설치 방법:
 ```bash
 pip install mss opencv-python numpy
+
+![데모 결과](demo_result.png)
