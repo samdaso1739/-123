@@ -1,2 +1,19 @@
-# -123
-프로젝트만들기
+# Screen Text & Image Detector
+
+컴퓨터 화면을 캡처하여 **텍스트(TEXT) 영역**과 **그림(IMAGE) 영역**을 구분해 박스로 표시하는 오픈소스 프로젝트입니다.
+
+## 프로젝트 개요
+- 화면을 캡처한 뒤 엣지(Canny)와 윤곽선(Contour)으로 후보 영역을 찾습니다.
+- 연결 요소 크기/개수와 색상 표준편차를 기준으로 `TEXT`(초록색 박스)와 `IMAGE`(파란색 박스)를 구별합니다.
+
+## 데모 및 예시
+- 실행 후 생성되는 결과 이미지(`demo_result.png`)에서 텍스트와 그림 영역이 구분되어 표시됩니다.
+
+## 사용한 패키지 및 버전
+- `mss` (설치 후 `pip show mss`로 버전 확인)
+- `opencv-python` (설치 후 `pip show opencv-python`로 버전 확인)
+- `numpy` (설치 후 `pip show numpy`로 버전 확인)
+
+설치 방법:
+```bash
+pip install mss opencv-python numpy
