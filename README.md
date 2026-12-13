@@ -19,3 +19,5 @@
 pip install mss opencv-python numpy
 ```
 ![데모 결과](demo_result.png)
+## photo-sketch - 202633977 - 윤재원
+사진을 연필 스케치로 바꾸는 도구입니다. 자세한 설명은 photo-sketch 폴더를 참고하세요.
